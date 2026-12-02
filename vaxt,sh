@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "tarix:$(date)"
+echo "server isleyir: $(uptime -p)"
