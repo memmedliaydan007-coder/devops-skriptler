@@ -19,3 +19,4 @@ Skripti işə salmaq:
 
 ./vaxt.sh
 Müəllif: [Aidan Memmedli]
+layiheye yeni komanda uzvu qosuldu 
